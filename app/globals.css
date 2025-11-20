@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255, 255, 255;
+  --text: 3, 7, 18;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--text));
+  background:
+    radial-gradient(60rem 60rem at 120% -10%, rgba(59,130,246,0.15), transparent 40%),
+    radial-gradient(50rem 50rem at -10% 120%, rgba(29,78,216,0.12), transparent 40%),
+    white;
+}
+
+.glass {
+  @apply bg-white/60 backdrop-blur-md border border-bloq-200/50 shadow-glow;
+}
+
+.grid-overlay {
+  background-image: radial-gradient(circle at 1px 1px, rgba(96,165,250,0.3) 1px, transparent 0);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.6) 20%, rgba(0,0,0,0) 70%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(40px);
+  opacity: 0.4;
+}
+
+.orb-1 { background: #60a5fa; width: 220px; height: 220px; top: -40px; right: 10%; }
+.orb-2 { background: #1e40af; width: 280px; height: 280px; bottom: -60px; left: 5%; }
+.orb-3 { background: #93c5fd; width: 180px; height: 180px; top: 30%; left: 70%; }
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-bloq-600 text-white px-5 py-3 font-medium tracking-wide hover:bg-bloq-700 transition shadow-glow;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-lg border border-bloq-300 text-bloq-700 px-5 py-3 font-medium hover:bg-bloq-50 transition;
+}
+
